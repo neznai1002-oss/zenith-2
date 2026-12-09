@@ -82,7 +82,7 @@ class ProManager(private val context: Context, private val prefs: AppPrefs) {
 
     companion object {
         val FORMAT: DateTimeFormatter = DateTimeFormatter.BASIC_ISO_DATE
-        private val PROMO_REGEX = Regex("^ZNPRO-(\\d{8})-([0-9A-F]{10})$")
+        private val PROMO_REGEX = Regex("""^ZNPRO-(\d{8})-([0-9A-F]{10})$""")
 
         fun sha256Hex(input: String): String =
             MessageDigest.getInstance("SHA-256")

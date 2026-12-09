@@ -227,7 +227,7 @@ fun ChatScreen(
                     DropdownMenu(
                         expanded = modeMenuOpen,
                         onDismissRequest = { modeMenuOpen = false },
-                        containerColor = Color(0xFF141A29)
+                        modifier = Modifier.background(Color(0xFF141A29))
                     ) {
                         AssistantMode.values().forEach { item ->
                             DropdownMenuItem(
