@@ -57,7 +57,7 @@ class ProManager(private val context: Context, private val prefs: AppPrefs) {
     private fun human(d: String): String = "${d.substring(6, 8)}.${d.substring(4, 6)}.${d.substring(0, 4)}"
 
     private fun expectedHash(date: String): String =
-        sha256Hex("$userId|$date\vert{}${AppConfig.PROMO_SECRET}").substring(0, 10).uppercase()
+        sha256Hex("$userId|$date|${AppConfig.PROMO_SECRET}").substring(0, 10).uppercase()
 
     fun activate(raw: String): PromoResult {
         val code = raw.trim().uppercase().replace(" ", "")
@@ -82,7 +82,7 @@ class ProManager(private val context: Context, private val prefs: AppPrefs) {
 
     companion object {
         val FORMAT: DateTimeFormatter = DateTimeFormatter.BASIC_ISO_DATE
-        private val PROMO_REGEX = Regex("""^ZNPRO-(\d{8})-([0-9A-F]{10})$""")
+        private val PROMO_REGEX = Regex("^ZNPRO-([0-9]{8})-([0-9A-F]{10})$")
 
         fun sha256Hex(input: String): String =
             MessageDigest.getInstance("SHA-256")
