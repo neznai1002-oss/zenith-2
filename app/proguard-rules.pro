@@ -1,0 +1,3 @@
+-keep class com.finis.zenith.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**

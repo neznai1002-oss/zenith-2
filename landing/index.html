@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zenith AI 2.0 — ИИ-ассистент для Android</title>
+<style>
+  :root { --bg:#07090f; --card:rgba(17,22,34,.78); --border:rgba(255,255,255,.12); --indigo:#6366f1; --cyan:#22d3ee; --text:#f1f5f9; --muted:#94a3b8; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  .glow { position:fixed; inset:0; pointer-events:none; z-index:-1; background:radial-gradient(circle at 20% 20%,rgba(99,102,241,.22),transparent 45%),radial-gradient(circle at 80% 80%,rgba(34,211,238,.18),transparent 45%); }
+  .wrap { max-width:980px; margin:0 auto; padding:28px 20px 64px; }
+  header { display:flex; justify-content:space-between; align-items:center; padding:12px 0 42px; }
+  .logo { font-weight:800; font-size:22px; background:linear-gradient(90deg,var(--indigo),var(--cyan)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+  .hero { text-align:center; padding:20px 0 48px; }
+  .badge { display:inline-block; padding:6px 14px; border-radius:999px; background:rgba(34,211,238,.12); border:1px solid rgba(34,211,238,.35); color:var(--cyan); font-size:13px; margin-bottom:18px; }
+  h1 { font-size:clamp(30px,6vw,52px); line-height:1.15; margin-bottom:16px; }
+  .hero p { color:var(--muted); max-width:620px; margin:0 auto 28px; font-size:17px; }
+  .btns { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .btn { text-decoration:none; padding:14px 24px; border-radius:14px; font-weight:600; font-size:15px; }
+  .btn-primary { background:linear-gradient(90deg,var(--indigo),var(--cyan)); color:#fff; }
+  .btn-ghost { background:var(--card); border:1px solid var(--border); color:var(--text); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:16px; margin-top:28px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:20px; padding:22px; backdrop-filter:blur(16px); }
+  .card h3 { margin-bottom:8px; font-size:18px; }
+  .card p { color:var(--muted); font-size:14.5px; }
+  h2 { font-size:26px; margin:54px 0 18px; text-align:center; }
+  .price { font-size:28px; font-weight:800; color:var(--cyan); margin:8px 0; }
+  ul { list-style:none; margin-top:12px; color:var(--muted); font-size:14px; }
+  ul li { margin-bottom:6px; }
+  footer { text-align:center; color:var(--muted); font-size:13px; margin-top:64px; }
+  footer a { color:var(--cyan); text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<div class="wrap">
+  <header><div class="logo">✦ Zenith AI 2.0</div><a class="btn btn-ghost" href="https://t.me/Maksim29112" target="_blank">@Maksim29112</a></header>
+  <section class="hero">
+    <div class="badge">Android 8.0 – 15 • Kotlin &amp; Jetpack Compose</div>
+    <h1>Быстрый ИИ-клиент с премиальным интерфейсом</h1>
+    <p>Потоковая генерация ответов, подсветка и копирование кода в 1 тап, стеклянная шторка, шейдеры и локальная история чатов.</p>
+    <div class="btns">
+      <a class="btn btn-primary" id="dl-btn" href="https://t.me/Maksim29112" target="_blank">Скачать APK v2.0</a>
+      <a class="btn btn-ghost" href="https://t.me/Maksim29112?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D1%84%D0%BE%D1%80%D0%BC%D0%B8%D1%82%D1%8C%20Zenith%20Pro." target="_blank">Купить Zenith Pro</a>
+    </div>
+  </section>
+  <div class="grid">
+    <div class="card"><h3>⚡ Мгновенный стриминг</h3><p>Ответ появляется по мере генерации через SSE с поддержкой любого OpenAI-совместимого API.</p></div>
+    <div class="card"><h3>🎨 Живой дизайн</h3><p>AGSL-шейдеры на Android 13+, эффект матового стекла, пружинные анимации и радиальная волна.</p></div>
+    <div class="card"><h3>💻 Режимы работы</h3><p>Переключайтесь между «Обычным», «Программированием» и «Учёбой» прямо в шапке чата.</p></div>
+  </div>
+  <h2>Тарифы</h2>
+  <div class="grid">
+    <div class="card"><h3>Free</h3><div class="price">0 ₽</div><ul><li>✓ 15 сообщений каждый день</li><li>✓ Все 3 режима ассистента</li><li>✓ Локальная история и Markdown</li></ul></div>
+    <div class="card" style="border-color:rgba(34,211,238,.45)"><h3>Zenith Pro ✦</h3><div class="price">299 ₽ / мес</div><p style="color:var(--cyan);font-weight:600">или 1990 ₽ / навсегда</p><ul><li>✓ Безлимитные сообщения</li><li>✓ Персональный ключ по ID</li><li>✓ Поддержка в Telegram</li></ul></div>
+  </div>
+  <h2>Наши продукты</h2>
+  <div class="grid">
+    <div class="card"><h3>✦ Zenith AI</h3><p>Флагманский Android-клиент для общения с нейросетями и работы с кодом.</p></div>
+    <div class="card"><h3>☁ HostFinis</h3><p>Надёжный хостинг для Telegram-ботов, сайтов и сервисов.</p></div>
+    <div class="card"><h3>◆ FinisHub</h3><p>Единый хаб инструментов и релизов экосистемы Finis.</p></div>
+  </div>
+  <footer>Связь и покупка Pro: <a href="https://t.me/Maksim29112" target="_blank">@Maksim29112</a></footer>
+</div>
+<script>
+  fetch('./update.json').then(r=>r.ok?r.json():null).then(d=>{if(d&&d.downloadUrl){const b=document.getElementById('dl-btn');b.href=d.downloadUrl;if(d.versionName)b.textContent='Скачать APK v'+d.versionName;}}).catch(()=>{});
+</script>
+</body>
+</html>

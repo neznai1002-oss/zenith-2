@@ -1,0 +1,7 @@
+{
+  "versionCode": 20,
+  "versionName": "2.0",
+  "changelog": "• Новый дизайн Zenith AI 2.0 с шейдерами и стеклянной шторкой\n• Потоковые ответы с подсветкой и копированием кода\n• Подписка Pro с привязкой к ID устройства",
+  "downloadUrl": "https://github.com/neznai1002-oss/zenith-2/releases/latest/download/Zenith-2.0.apk",
+  "forceUpdate": false
+}
